@@ -1,0 +1,19 @@
+{
+    "September 1939 - December 1939": [
+      { "date": "1939-09-01", "text": "German Invasion of Poland officially beginning World War 2." },
+      { "date": "1939-09-03", "text": [
+        "The United Kingdom, New Zealand, Australia and British India declare war on Germany.", 
+        "France declares war on Germany.",
+        "The United Kingdom and France enter the “Phoney War” part of World War 2 against Germany."
+      ]},
+      { "date": "1939-09-04", "text": "Nepal declares war on Germany." },
+      { "date": "1939-09-05", "text": "USA Declares Neutrality in World War 2."},
+      { "date": "1939-09-06", "text": "South Africa declares war on Germany."}
+    ],
+    "1941": [
+      { "date": "1941-12-07", "text": "Attack on Pearl Harbor; US enters the war." }
+    ],
+    "1944": [
+      { "date": "1944-06-06", "text": "D-Day: Allied landings in Normandy." }
+    ]
+  }
